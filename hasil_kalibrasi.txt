@@ -1,0 +1,3 @@
+Data ke-0:110.55
+Data ke-1:220
+Data ke-2:165.55
