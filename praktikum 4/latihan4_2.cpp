@@ -4,6 +4,8 @@
 #include <cmath>  // Pustaka fungsi matematika (std::sqrt)
 #include <string> // Pustaka string untuk membaca teks header
 
+// Ada modifikasi kode, yaitu kan kelas partikel ada atribut private, tapi langsung dipanggil gitu aja tanpa method, jadi bikin method get_...
+
 // 1. Blueprint Objek  
 class Partikel {  
 private:  
