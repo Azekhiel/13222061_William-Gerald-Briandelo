@@ -1,0 +1,1 @@
+Error karena variabel total menjadi variabel lokal dari blok for.
